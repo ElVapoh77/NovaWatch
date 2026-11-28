@@ -1,5 +1,16 @@
 [
     {
+        "id": "f8b6c594d05d410830ab91be48dadcdfe1018f37952e39c62e86c16bbec4e3f0",
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-11-28T15:32:49+00:00",
+        "collected_at": "2026-11-28T16:52:39.877487+00:00"
+    },
+    {
         "id": "76470ba711a6bf05ce991e629e7500db1d747193024d783ba034e7a4684216e6",
         "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
         "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",

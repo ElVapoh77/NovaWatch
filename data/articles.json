@@ -1,5 +1,16 @@
 [
     {
+        "id": "0682af214998d4165c4dc3cad7dc588f48fe3e1094950bfa13a6f4ad30c45d5b",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-11-28T17:45:59+00:00",
+        "collected_at": "2026-11-28T22:47:06.688788+00:00"
+    },
+    {
         "id": "f8b6c594d05d410830ab91be48dadcdfe1018f37952e39c62e86c16bbec4e3f0",
         "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
         "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",

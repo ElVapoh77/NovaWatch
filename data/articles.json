@@ -1,5 +1,93 @@
 [
     {
+        "id": "ec77c09999726a0f0eb527dd4b5a42eb1d836dd882d4091250c22af9d67a9eb7",
+        "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+        "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+        "summary": "<p>La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/react2keys-react2shell-vol-secrets/\">React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-01T05:57:43+00:00",
+        "collected_at": "2026-12-01T06:52:29.548629+00:00"
+    },
+    {
+        "id": "8cc2ffa5ee3792094caef675498bc69c4f9694eaad46dfb40e4ca5dcd7a74ac2",
+        "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+        "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-11-30T23:16:29+00:00",
+        "collected_at": "2026-12-01T06:52:29.615583+00:00"
+    },
+    {
+        "id": "744d07f6ce5a9000a1ea032564a2bb05a982c7e6ebcbf7d3d47eb4b203d73756",
+        "title": "Turnitin confirms student data exposed in education platform breach",
+        "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+        "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-11-30T21:26:26+00:00",
+        "collected_at": "2026-12-01T06:52:29.615590+00:00"
+    },
+    {
+        "id": "5eb128a773ccda5321f55f86124c3f3512026a98f14bf38f4039b60f4788891e",
+        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+        "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-11-30T20:18:59+00:00",
+        "collected_at": "2026-12-01T06:52:29.615595+00:00"
+    },
+    {
+        "id": "03ed2902255b36c2ffd3545f3a96484738db44d29433f46d526f4806c7061ec4",
+        "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
+        "link": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
+        "summary": "<p>Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/\">Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-11-30T17:00:00+00:00",
+        "collected_at": "2026-12-01T06:52:29.548637+00:00"
+    },
+    {
+        "id": "96dedd8f04bac3c6640fb2a7488d496823ec6e9cb5247a9a043e8d59af2a50ee",
+        "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+        "link": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
+        "summary": "<p>Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/\">Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-11-30T16:27:00+00:00",
+        "collected_at": "2026-12-01T06:52:29.548642+00:00"
+    },
+    {
+        "id": "06e868b9b24844335d694e91dd02d5e096089af506285278628c4f6b0c7f85e3",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-11-30T16:20:14+00:00",
+        "collected_at": "2026-12-01T06:52:29.615599+00:00"
+    },
+    {
+        "id": "566950b3af1d3d47bbdb3d77d9d75b81ef3dec25c729f23b8060872f12f6fe4e",
+        "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+        "link": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+        "summary": "<p>nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/\">nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-11-30T15:38:19+00:00",
+        "collected_at": "2026-12-01T06:52:29.548646+00:00"
+    },
+    {
         "id": "cd452867ef807d4e7cb4daafda327b39f20e19a0f38f31462b3bc72e3dcaf700",
         "title": "AI agents can cut security corners—and you wouldn’t even notice",
         "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",

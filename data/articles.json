@@ -1,5 +1,104 @@
 [
     {
+        "id": "529eb14ae2c212f98df0c06681f463396eb80df98b6d877beb6640fa20584096",
+        "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+        "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T14:15:23+00:00",
+        "collected_at": "2026-12-04T14:49:27.980131+00:00"
+    },
+    {
+        "id": "7a0e181a647a3cbd10a442415aba011a371d7d4628f73fd7abfba9b95db71359",
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T13:05:24+00:00",
+        "collected_at": "2026-12-04T14:49:27.980140+00:00"
+    },
+    {
+        "id": "94c28b6c98aeba447b5cbdc427c07fd2e1926381800b83a94a4cfa448255d7c7",
+        "title": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
+        "link": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
+        "summary": "<p>Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/\">Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-04T12:34:07+00:00",
+        "collected_at": "2026-12-04T14:49:27.937775+00:00"
+    },
+    {
+        "id": "1157dacd31f196fe6ca63c976ea5ec5318bcf5da13105b3f579a512c92d51eb8",
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T10:50:25+00:00",
+        "collected_at": "2026-12-04T14:49:27.980145+00:00"
+    },
+    {
+        "id": "2ea574c806a10c245e42a1235a42ed7af9bf4fd72768024b5b1245d71defdc31",
+        "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
+        "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
+        "summary": "<p>CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/\">CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-04T10:31:45+00:00",
+        "collected_at": "2026-12-04T14:49:27.937784+00:00"
+    },
+    {
+        "id": "edc2f3c402fc8b8b6c4629071713ab2b4c7cc132acf09710b08f524557347147",
+        "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+        "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+        "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T09:44:22+00:00",
+        "collected_at": "2026-12-04T14:49:27.980150+00:00"
+    },
+    {
+        "id": "0b41cbeabbbbc73946b486f58296fdf3324a7013938af743b2d5e489cb85465b",
+        "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+        "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+        "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T08:38:40+00:00",
+        "collected_at": "2026-12-04T14:49:27.980155+00:00"
+    },
+    {
+        "id": "213cace9a09f6bd047b4f4c60dd5fcda86f608569abfeaa99cfba5f167f13794",
+        "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+        "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+        "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T07:37:14+00:00",
+        "collected_at": "2026-12-04T14:49:27.980161+00:00"
+    },
+    {
+        "id": "ce337c83855a2293ce42413afcde6a7972afa90fe812bbc848f82a0837ac1541",
+        "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
+        "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
+        "summary": "<p>PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/\">PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-04T06:29:00+00:00",
+        "collected_at": "2026-12-04T14:49:27.937790+00:00"
+    },
+    {
         "id": "efc9b074682be32874190aca8cb4fb2ae333d8d78f5e478eb1152c4e25e8191f",
         "title": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
         "link": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
@@ -20,6 +119,138 @@
         "language": "en",
         "published": "2026-12-04T01:08:48+00:00",
         "collected_at": "2026-12-04T05:56:39.348185+00:00"
+    },
+    {
+        "id": "b244a7f2c71590c5dc7f1d17ba91d111ffc8fe843476feedfbe967df6dd90e32",
+        "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503946+00:00"
+    },
+    {
+        "id": "5bc0da8e1bc04fd06054c26e518fd65466675e9d621b21bb6e7b7c3a72ed7aa0",
+        "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+        "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503951+00:00"
+    },
+    {
+        "id": "da269b6ea3ca7ef78a20cc64583485c2ec9ecf91daab2286b3bc19d529691790",
+        "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503955+00:00"
+    },
+    {
+        "id": "e1a74c07597d38d68a62e97e052be12acbf8bb9f5a26d82fa990b57153def779",
+        "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503960+00:00"
+    },
+    {
+        "id": "ea34b8bd86f08bb496b89302bf95251fade6f43114edfe4ebba462990d99d696",
+        "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503965+00:00"
+    },
+    {
+        "id": "f08ffc020f09124fa1269ce86fe884ac5fdd086acb78a1103009b73b2d2d8b01",
+        "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+        "summary": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503969+00:00"
+    },
+    {
+        "id": "6c9882d4e3810f4e5594b0311840cebccfde88542bb737671f60a074cfa2c571",
+        "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503974+00:00"
+    },
+    {
+        "id": "236be0ffa35b50a017c826e213685b938e2e31ca1b316ab14ab6d2ba09dec2bd",
+        "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503978+00:00"
+    },
+    {
+        "id": "d858646b5b2e90dc386e92b4ff96549f44fce9c2b00c6f834ea10a9ea1cbb15e",
+        "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503983+00:00"
+    },
+    {
+        "id": "464eda0c54288b2d87434cdab7b4db6c9b7cc29d8be7dd1a5b786d0834131047",
+        "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503988+00:00"
+    },
+    {
+        "id": "f0cdb74e2da78f7982ac650d58ddb7de6b0c012acd673c45f5f1f23f01653838",
+        "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503992+00:00"
+    },
+    {
+        "id": "65f2b1a49d11b02a9d50fe70abd31244f0f1ca08ea51aacdf0faff55d551c9f5",
+        "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-04T00:00:00+00:00",
+        "collected_at": "2026-12-04T14:49:26.503997+00:00"
     },
     {
         "id": "c7b610eb86ea2801fd59c386e8d77bf0a19e1e493eb9da63c830ac20186f9069",

@@ -1,5 +1,71 @@
 [
     {
+        "id": "2fe91a352c37e6905e1cc88200373c77017eaaa3618ddadd2181947248c76548",
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T21:56:42+00:00",
+        "collected_at": "2026-12-04T22:29:51.119816+00:00"
+    },
+    {
+        "id": "759baee8b3a13bdf6832231750fe8363e1316a7597077d061dd8eea7ae81a66c",
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T19:18:19+00:00",
+        "collected_at": "2026-12-04T22:29:51.119824+00:00"
+    },
+    {
+        "id": "d683d40c566b285c7e42a2e3c80e7c1a11085aa6e9e227bd6d50ee66cf781b17",
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T18:09:49+00:00",
+        "collected_at": "2026-12-04T22:29:51.119829+00:00"
+    },
+    {
+        "id": "bf2d882769df4a114390abf2ffe63904de1f142c3b0a405e4ffb21c9a05a5f57",
+        "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
+        "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
+        "summary": "<p>Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/\">Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-04T15:04:38+00:00",
+        "collected_at": "2026-12-04T22:29:50.932005+00:00"
+    },
+    {
+        "id": "b34a9440190f077017793188eb0d5334e73b9ecea4b079243967d11cfe2f58c1",
+        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+        "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-04T15:00:10+00:00",
+        "collected_at": "2026-12-04T22:29:51.119834+00:00"
+    },
+    {
+        "id": "4c7b81f82fa593aa8cf9ba9cbe93d3473562de7d9740409670389c940d0b99ad",
+        "title": "Arke : l’alternative open source à l’Explorateur de Windows",
+        "link": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
+        "summary": "<p>Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/\">Arke : l’alternative open source à l’Explorateur de Windows</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-04T15:00:00+00:00",
+        "collected_at": "2026-12-04T22:29:50.932014+00:00"
+    },
+    {
         "id": "529eb14ae2c212f98df0c06681f463396eb80df98b6d877beb6640fa20584096",
         "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
         "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",

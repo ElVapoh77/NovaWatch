@@ -1,5 +1,27 @@
 [
     {
+        "id": "59e0e37d0414d79f2ad6fe0ce7e05d4e3ef524d6377c2c829541907fe428d3c7",
+        "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+        "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+        "summary": "[...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-05T14:10:19+00:00",
+        "collected_at": "2026-12-05T14:20:52.618183+00:00"
+    },
+    {
+        "id": "e45694a18de15cfabfb8962c29717235c44924aa74b605dd9cef1c67ccb44e36",
+        "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+        "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+        "summary": "<p>Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/\">Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-05T07:00:00+00:00",
+        "collected_at": "2026-12-05T14:20:52.523896+00:00"
+    },
+    {
         "id": "2fe91a352c37e6905e1cc88200373c77017eaaa3618ddadd2181947248c76548",
         "title": "G.SKILL website hacked to distribute malware in software downloads",
         "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",

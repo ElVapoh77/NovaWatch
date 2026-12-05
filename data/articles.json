@@ -1,5 +1,38 @@
 [
     {
+        "id": "d82a403de19bd83fdeea214a9cef289cd9c730202c821a4c2fb728c33a0e8b9e",
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-05T20:33:30+00:00",
+        "collected_at": "2026-12-05T22:18:33.747457+00:00"
+    },
+    {
+        "id": "58f33c5158d0277e41c866ba85bc6fbc40635cd6bbe74fcf0ce2abe1271bacb1",
+        "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-05T19:29:11+00:00",
+        "collected_at": "2026-12-05T22:18:33.747469+00:00"
+    },
+    {
+        "id": "2f1e07f4ee29d656fb087727ff979742edcd95ef1670dc4f354be09e2637c1c0",
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-05T15:05:15+00:00",
+        "collected_at": "2026-12-05T22:18:33.747478+00:00"
+    },
+    {
         "id": "59e0e37d0414d79f2ad6fe0ce7e05d4e3ef524d6377c2c829541907fe428d3c7",
         "title": "CTM360: Fake Google Play and App Store pages push casino scams",
         "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",

@@ -1,5 +1,60 @@
 [
     {
+        "id": "674808351629a9f07b018504f34d2b4f226cc031c244531f35ea605126814d8f",
+        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+        "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-06T21:27:55+00:00",
+        "collected_at": "2026-12-06T21:52:22.858384+00:00"
+    },
+    {
+        "id": "af75c21e0ebf65af7405e533cf05ad2d116b92bfc0741ed3cb6f71962de6334b",
+        "title": "Liberty Mutual investigates data breach after hackers email customers",
+        "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-06T21:01:30+00:00",
+        "collected_at": "2026-12-06T21:52:22.858394+00:00"
+    },
+    {
+        "id": "0b5574bdcccb362504ccdcc961ec09f1e3e8cf86806aaa5a50bb9a6bda06d5cc",
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-06T18:36:49+00:00",
+        "collected_at": "2026-12-06T21:52:22.858401+00:00"
+    },
+    {
+        "id": "94f3bf2a7f05b04edc73bcb4dda04c1225aee62ff7bed8ed14da9855eb0b2af1",
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-06T17:23:14+00:00",
+        "collected_at": "2026-12-06T21:52:22.858408+00:00"
+    },
+    {
+        "id": "e0730224fe35111a2f5a260d4bceac6712ec40c3325838ccd0bb733b814f582f",
+        "title": "Monash IVF data breach exposes fertility, patient data",
+        "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-06T15:13:25+00:00",
+        "collected_at": "2026-12-06T21:52:22.858413+00:00"
+    },
+    {
         "id": "d82a403de19bd83fdeea214a9cef289cd9c730202c821a4c2fb728c33a0e8b9e",
         "title": "Mixpanel discloses new security breach impacting customers",
         "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",

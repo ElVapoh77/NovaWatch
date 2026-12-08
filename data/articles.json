@@ -1,5 +1,93 @@
 [
     {
+        "id": "372747007977091aa4ddd54c109a1e3eb00c7d8ee6ca1aa90b00dde335810ba5",
+        "title": "AARP takes systems offline over AI-related security concerns",
+        "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+        "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-08T01:25:53+00:00",
+        "collected_at": "2026-12-08T05:00:18.588372+00:00"
+    },
+    {
+        "id": "4ce45e8eb6bdb33e11574ce53fd1986d9b6284926e3f9de239935ebe1f16c139",
+        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+        "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-07T22:32:02+00:00",
+        "collected_at": "2026-12-08T05:00:18.588383+00:00"
+    },
+    {
+        "id": "20d60771357a1ad27d88fa77119dc7d15499d11882374283cbbb2ad852a538d9",
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+        "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-07T22:15:18+00:00",
+        "collected_at": "2026-12-08T05:00:18.588390+00:00"
+    },
+    {
+        "id": "e2e3f607e7aff01af42d656f462c2de435ffc95c232fc93d1329e9de2e593824",
+        "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+        "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+        "summary": "<p>La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/\">Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-07T20:45:00+00:00",
+        "collected_at": "2026-12-08T05:00:18.471662+00:00"
+    },
+    {
+        "id": "cb0155aefa4ac046e99da65b4da5f56dc1a4952afa3b428de817885e52d3e938",
+        "title": "LG Energy Solution cyberattack disrupts global production",
+        "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+        "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-07T20:30:40+00:00",
+        "collected_at": "2026-12-08T05:00:18.588395+00:00"
+    },
+    {
+        "id": "25b12c711f53d1ec38386af4e87689a597378f52dd76b29b0046bce250221131",
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-07T18:25:28+00:00",
+        "collected_at": "2026-12-08T05:00:18.588401+00:00"
+    },
+    {
+        "id": "a32337c4fc52b1f3e3cfc12b6209cd21a51807a08a94599b7a151cfe3adec003",
+        "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
+        "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
+        "summary": "<p>Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/\">Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-07T17:00:00+00:00",
+        "collected_at": "2026-12-08T05:00:18.471672+00:00"
+    },
+    {
+        "id": "76d5deef2d1cee064ec86ac8ccff3f1e132ffacdcb1ffea2146a74c6eee73329",
+        "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
+        "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+        "summary": "<p>TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/\">TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-07T15:49:26+00:00",
+        "collected_at": "2026-12-08T05:00:18.471679+00:00"
+    },
+    {
         "id": "2aee6bcf655fdfc1d98ee7ccf520eaaa42bba23965a7bda5f3babfeaab5380a1",
         "title": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
         "link": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
@@ -110,6 +198,17 @@
         "collected_at": "2026-12-07T15:18:02.789224+00:00"
     },
     {
+        "id": "ec032da732ad5af8161511c557d33ac63622ca1439827e23f91e5b0a4c652366",
+        "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-07T09:34:17+00:00",
+        "collected_at": "2026-12-08T05:00:18.588428+00:00"
+    },
+    {
         "id": "29a4574a28d4fa4794f78627ab6306db5a45ed6a901337ba082ab4d17c3ace45",
         "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
         "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
@@ -152,6 +251,61 @@
         "language": "fr",
         "published": "2026-12-07T07:40:30+00:00",
         "collected_at": "2026-12-07T15:18:02.602476+00:00"
+    },
+    {
+        "id": "d901e7dd0d8374dd67370c7d0a6d2efdf9ec6d4865dd678396580d9412cb0229",
+        "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-07T00:00:00+00:00",
+        "collected_at": "2026-12-08T05:00:17.040821+00:00"
+    },
+    {
+        "id": "b3352601db5f9ea6db987e471c7692b0967ba345424ff02b8328e9b06ad921d6",
+        "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-07T00:00:00+00:00",
+        "collected_at": "2026-12-08T05:00:17.040826+00:00"
+    },
+    {
+        "id": "215ff237fa916481e24557989a1ec34ec30df26d193237aba11b3fa4bde6d0fd",
+        "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-07T00:00:00+00:00",
+        "collected_at": "2026-12-08T05:00:17.040832+00:00"
+    },
+    {
+        "id": "4df11d4c5ec32ada5e2fd0acb465864185e42e99cbbbd0f6203045278731fd01",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+        "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est...",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-07T00:00:00+00:00",
+        "collected_at": "2026-12-08T05:00:17.040837+00:00"
+    },
+    {
+        "id": "6f43a8dc7afefce66e24b9f0ae3f90384493c17ff3e9bcef44c9dffe89eb55ac",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+        "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+        "source": "CERT-FR Alertes",
+        "category": "Alertes",
+        "language": "fr",
+        "published": "2026-12-07T00:00:00+00:00",
+        "collected_at": "2026-12-08T05:00:17.110072+00:00"
     },
     {
         "id": "674808351629a9f07b018504f34d2b4f226cc031c244531f35ea605126814d8f",

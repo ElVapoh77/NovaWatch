@@ -1,5 +1,60 @@
 [
     {
+        "id": "019d2d75b059f9897e16f934a1d81e95947eddc2a219e6b4883ffb7b89cefdd8",
+        "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+        "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+        "summary": "<p>Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/\">Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-10T06:00:37+00:00",
+        "collected_at": "2026-12-10T06:53:09.498660+00:00"
+    },
+    {
+        "id": "3fc67faed671041e1f41131f3c5687d2a2f3b5eba26c57a2a0bcbf9e0624f5dc",
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-09T23:05:10+00:00",
+        "collected_at": "2026-12-10T06:53:09.603789+00:00"
+    },
+    {
+        "id": "e796232c43d6b38290bb0d713a3a24198a3bd48e15f002fd418829b8541201a0",
+        "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+        "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-09T20:57:15+00:00",
+        "collected_at": "2026-12-10T06:53:09.603798+00:00"
+    },
+    {
+        "id": "671702f3fca85e443399b99f328ed0aa47916f6c99bca2c964e9589d248169ff",
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+        "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-09T20:11:08+00:00",
+        "collected_at": "2026-12-10T06:53:09.603805+00:00"
+    },
+    {
+        "id": "075e57564d28ce97177d0f8581ee5204c2872ede363051bfe8f598fe68360f08",
+        "title": "Explorateur de Windows : 3 alternatives open source à découvrir",
+        "link": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
+        "summary": "<p>Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/\">Explorateur de Windows : 3 alternatives open source à découvrir</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-09T17:05:35+00:00",
+        "collected_at": "2026-12-10T06:53:09.498668+00:00"
+    },
+    {
         "id": "3ca46f6cb8567d5480b73225fb3c67e1ecb149e66437cddb79d3cce4c23fa3b1",
         "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
         "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",

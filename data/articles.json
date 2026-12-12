@@ -1,5 +1,104 @@
 [
     {
+        "id": "1b26112c146fc375fa5d150115d821391860f45d4574ecd3ef0a37373bf6105c",
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T20:16:48+00:00",
+        "collected_at": "2026-12-12T07:43:21.118819+00:00"
+    },
+    {
+        "id": "cc540a0c6027b7f1e13ecae021915024e0dd1ebfa11c8709c8f06a9ca00aa098",
+        "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+        "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+        "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T19:28:28+00:00",
+        "collected_at": "2026-12-12T07:43:21.118828+00:00"
+    },
+    {
+        "id": "7d1b3c3c2e08f88f8bdb40bb60c28423cfcf5b50c7eae6087f8dcc7d2d2b211e",
+        "title": "Czech government shuts down IT systems to contain cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+        "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T18:20:25+00:00",
+        "collected_at": "2026-12-12T07:43:21.118833+00:00"
+    },
+    {
+        "id": "4e4babceed0bc230df5707f948266959ea3effbaf3dbabf5db4661c706d85a2f",
+        "title": "Unpatched critical orjson Python library flaws allow code execution",
+        "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+        "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T17:48:35+00:00",
+        "collected_at": "2026-12-12T07:43:21.118838+00:00"
+    },
+    {
+        "id": "d0778446be3fc5b8e0bc32c34c3b55f35c58d3f127a773671940fb063b4f9dad",
+        "title": "FL Studio tells users 'please update' to fix code execution flaw",
+        "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+        "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T17:30:58+00:00",
+        "collected_at": "2026-12-12T07:43:21.118843+00:00"
+    },
+    {
+        "id": "0d050d0a2e1157bddd6e4c0ecd431e9de9255ec016c9482031cd9e993b5dc633",
+        "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+        "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+        "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T17:09:20+00:00",
+        "collected_at": "2026-12-12T07:43:21.118848+00:00"
+    },
+    {
+        "id": "ac87e7e7fb102b9ed517f72ed8e67208c757a5f7eea06c40cb96a1d1cafbd6ea",
+        "title": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
+        "link": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
+        "summary": "<p>RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/\">Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-11T16:45:00+00:00",
+        "collected_at": "2026-12-12T07:43:21.018087+00:00"
+    },
+    {
+        "id": "689f383b9a52aaa2ad20bb1fd29204ebdc2f0a724d5220214810551a1afaaade",
+        "title": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
+        "link": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/",
+        "summary": "<p>Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/\">Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-11T15:41:49+00:00",
+        "collected_at": "2026-12-12T07:43:21.018095+00:00"
+    },
+    {
+        "id": "99b292fc730de49bbdbcde1a43980a2641ee14802e7001ee663d448a629de08c",
+        "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+        "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+        "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-11T15:01:11+00:00",
+        "collected_at": "2026-12-12T07:43:21.118853+00:00"
+    },
+    {
         "id": "795a44ac7430551ba6a6a3a4c6580e777889f1f6696582a3134505ed67d49cfd",
         "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
         "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",

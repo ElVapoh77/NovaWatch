@@ -1,5 +1,38 @@
 [
     {
+        "id": "5c6824066ad9658c236c64c31692faa391bca1622b80ba022ba611448311fada",
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-12T17:50:56+00:00",
+        "collected_at": "2026-12-13T00:06:56.600637+00:00"
+    },
+    {
+        "id": "ae974a2158d68d1270d254452e49d3a3c996eb818bb5aa063ad8fd1406503ed9",
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-12T15:16:54+00:00",
+        "collected_at": "2026-12-13T00:06:56.600647+00:00"
+    },
+    {
+        "id": "15777dabaecf73c1b0c898bac9704b7a44567670d298f6f46e1bd905803ccaa1",
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-12T14:10:19+00:00",
+        "collected_at": "2026-12-13T00:06:56.600655+00:00"
+    },
+    {
         "id": "1b26112c146fc375fa5d150115d821391860f45d4574ecd3ef0a37373bf6105c",
         "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
         "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",

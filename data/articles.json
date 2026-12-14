@@ -1,5 +1,16 @@
 [
     {
+        "id": "e09c4e9a2870d8e080b7313f5d76e8ed4ca22f7714d1179732b7ace810444d4f",
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-13T15:26:13+00:00",
+        "collected_at": "2026-12-14T05:04:39.077616+00:00"
+    },
+    {
         "id": "5c6824066ad9658c236c64c31692faa391bca1622b80ba022ba611448311fada",
         "title": "EVE Online data breach exposes players' real-world identities",
         "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",

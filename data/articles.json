@@ -1,5 +1,148 @@
 [
     {
+        "id": "ea1a1277ecd142b81272a6b32c67daabf992c4bacaebb8d6059dd8c24de5b542",
+        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+        "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T16:18:25+00:00",
+        "collected_at": "2026-12-15T16:48:32.719965+00:00"
+    },
+    {
+        "id": "14a6436aaf2efbe57532a4a22a85c160b34bfe205630e025a99732dea93c1704",
+        "title": "Trend Micro discloses data breach after NemesIIS attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+        "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T16:00:30+00:00",
+        "collected_at": "2026-12-15T16:48:32.719976+00:00"
+    },
+    {
+        "id": "7b097a83867062239cefd2c757f91e798257fd6756715f6d921f62b11decffc0",
+        "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
+        "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
+        "summary": "<p>Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/\">Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-15T16:00:00+00:00",
+        "collected_at": "2026-12-15T16:48:32.629386+00:00"
+    },
+    {
+        "id": "6a8be1d8e01ebc48615314183d8f379674c86cb9c89b692b9a385a64c8898ca8",
+        "title": "Cloud security: Credentials can be rotated, but trust can't",
+        "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+        "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T15:01:11+00:00",
+        "collected_at": "2026-12-15T16:48:32.719984+00:00"
+    },
+    {
+        "id": "46cea807eb56c2bf3eea63f20db2ea5923d2a8a13fee3a0bc655f2b8eb9f9bf0",
+        "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+        "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
+        "summary": "<p>Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/\">Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-15T13:55:00+00:00",
+        "collected_at": "2026-12-15T16:48:32.629398+00:00"
+    },
+    {
+        "id": "142c9567c211601b19cf1ce043fe4f075e0fdc377d53faacff1d777fa4dfccac",
+        "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
+        "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
+        "summary": "<p>Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/\">Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-15T12:50:52+00:00",
+        "collected_at": "2026-12-15T16:48:32.629406+00:00"
+    },
+    {
+        "id": "c157087e4efda944e37ec2c02e19a5b93e1c99765f093d4c0e534f5869ce9294",
+        "title": "Woolworths reports $180 million sales loss after cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+        "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T11:14:19+00:00",
+        "collected_at": "2026-12-15T16:48:32.719991+00:00"
+    },
+    {
+        "id": "277fcc96c34930befff191c02edc7afef9c6143bbec18b547d3c82f8213fb9ec",
+        "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+        "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T09:54:27+00:00",
+        "collected_at": "2026-12-15T16:48:32.719997+00:00"
+    },
+    {
+        "id": "83d46b96bd2709573986f3e49a546e1d05d6b1fd8733c803902058f90c69b117",
+        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T08:55:30+00:00",
+        "collected_at": "2026-12-15T16:48:32.720004+00:00"
+    },
+    {
+        "id": "f2f5b571ce12891dfe0a520f1a91b8801b97208aa05af1d04552483498adaf9f",
+        "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+        "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T08:47:51+00:00",
+        "collected_at": "2026-12-15T16:48:32.720010+00:00"
+    },
+    {
+        "id": "c21cd2555f3203e07067e404c84d1209b7640c0a54a44162fcfb4ecc703bafda",
+        "title": "Barnes & Noble discloses data breach exposing customer info",
+        "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+        "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T07:29:12+00:00",
+        "collected_at": "2026-12-15T16:48:32.720017+00:00"
+    },
+    {
+        "id": "a31b1ee44b7f5db8fd90fdb124ad0d8613705c950e5f54d3e0de987d890601ce",
+        "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
+        "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
+        "summary": "<p>Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/akira-ransomware-operation-dystopia/\">L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-15T06:49:00+00:00",
+        "collected_at": "2026-12-15T16:48:32.629413+00:00"
+    },
+    {
+        "id": "da315a96cfb4d922f629bbe6436f762e24eff61fc4b53024fc5c1572699f62a5",
+        "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
+        "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
+        "summary": "<p>Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/\">Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-15T06:00:48+00:00",
+        "collected_at": "2026-12-15T16:48:32.629419+00:00"
+    },
+    {
         "id": "b9b5ae5da7aee7c87b4badf29945c2d5339bd122ea431b90d2939480911a5713",
         "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
         "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",

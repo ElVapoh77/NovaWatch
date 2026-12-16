@@ -1,5 +1,170 @@
 [
     {
+        "id": "4d78e6cfa35c4916ffe5c77fd681044c78cfd860c9508927cbdfed3ccf43e8fa",
+        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+        "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+        "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T18:15:05+00:00",
+        "collected_at": "2026-12-16T18:56:27.087187+00:00"
+    },
+    {
+        "id": "896e1d7b550599aa90df5519b93875933962d77ee1092198ec3c6bd8413f5a69",
+        "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+        "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+        "summary": "<p>Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/portable-markdown-format-alternative-pdf/\">Portable Markdown : ce nouveau format open source veut concurrencer le PDF</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T17:49:00+00:00",
+        "collected_at": "2026-12-16T18:56:26.992654+00:00"
+    },
+    {
+        "id": "ee8fc6811792d84856f292794914d1b64b4efcc6ddeba3de60176bef74ca6b9a",
+        "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+        "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+        "summary": "<p>Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/\">VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T16:57:00+00:00",
+        "collected_at": "2026-12-16T18:56:26.992662+00:00"
+    },
+    {
+        "id": "cac03681124e0dfcebffe16cfcc725bc0f11ce3385487c7d1fd270ebed6d50e8",
+        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+        "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+        "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T16:46:07+00:00",
+        "collected_at": "2026-12-16T18:56:27.087195+00:00"
+    },
+    {
+        "id": "5798d5e3e80c3090c44273a174e334a71d7bb0b3ac78c7d724a0db05327b25ff",
+        "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+        "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+        "summary": "<p>Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/securite-active-directory-resolutions-2027/\">Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T16:24:13+00:00",
+        "collected_at": "2026-12-16T18:56:26.992668+00:00"
+    },
+    {
+        "id": "60410cb642a68fcbd313be1dfd950fe138b12c5204abf8232018cdf9eeb4b0bb",
+        "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
+        "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
+        "summary": "<p>Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/\">Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T16:00:00+00:00",
+        "collected_at": "2026-12-16T18:56:26.992674+00:00"
+    },
+    {
+        "id": "3e6b682001d0a82b979496807c4516afc540db0d8d2c8a40c0f7d4d44258236b",
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T15:28:51+00:00",
+        "collected_at": "2026-12-16T18:56:27.087201+00:00"
+    },
+    {
+        "id": "8911dda1d88811361905dcab2457bbfb0f0f8bac4180befab9d88d7521f6e38f",
+        "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+        "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+        "summary": "<p>Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/\">Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T15:17:26+00:00",
+        "collected_at": "2026-12-16T18:56:26.992678+00:00"
+    },
+    {
+        "id": "49e7d9c0e64f60afc6b9f699a3e42a1885576ab686394a6c877292ea9ba788b9",
+        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+        "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+        "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T15:00:10+00:00",
+        "collected_at": "2026-12-16T18:56:27.087206+00:00"
+    },
+    {
+        "id": "85b9e5dcfc856a95e9b9483b76cba3cd1988cbf31af93913990c08311f9f7dc1",
+        "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+        "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+        "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T13:01:09+00:00",
+        "collected_at": "2026-12-16T18:56:27.087211+00:00"
+    },
+    {
+        "id": "093e1028ab9e968605c95045dae38a720a81064a8f1ad6a49ec14915ab73c78c",
+        "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+        "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+        "summary": "<p>Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nis-2-loi-resilience-adoptee/\">NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T11:12:00+00:00",
+        "collected_at": "2026-12-16T18:56:26.992683+00:00"
+    },
+    {
+        "id": "f58ec63d72c96e4a10a1be36ab0f957b2e34cac587ed8368c184aebbd6431f16",
+        "title": "Microsoft fixes Windows Hello issues caused by December updates",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+        "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T10:54:04+00:00",
+        "collected_at": "2026-12-16T18:56:27.087216+00:00"
+    },
+    {
+        "id": "0d2020c3f918f50d1634ce82bc8a85192432ef5669cdc39eaf4de8f325517370",
+        "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
+        "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
+        "summary": "<p>Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/\">Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T10:35:02+00:00",
+        "collected_at": "2026-12-16T18:56:26.992688+00:00"
+    },
+    {
+        "id": "d151caade2fef17ad637f0e06f2ee3504730744e6c5a24f133b061c9d02dd9f0",
+        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T09:34:00+00:00",
+        "collected_at": "2026-12-16T18:56:27.087221+00:00"
+    },
+    {
+        "id": "acb43ccfffaa77ffee401609de123456f9731575bedeba02e1e8ac2a448b890e",
+        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+        "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T08:29:14+00:00",
+        "collected_at": "2026-12-16T18:56:27.087226+00:00"
+    },
+    {
         "id": "2b42c6c24332b6bf93936cf9395b98329426cda8fe56ab47af73b9909299fe14",
         "title": "Insurance giant MetLife discloses breach of groups benefits portals",
         "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
@@ -53,6 +218,28 @@
         "language": "fr",
         "published": "2026-12-16T05:00:00+00:00",
         "collected_at": "2026-12-16T08:03:55.886472+00:00"
+    },
+    {
+        "id": "b1894e2648a8235967785dcb2ccbe6403def13ab5faf663ae466abfd340bf8c0",
+        "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+        "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-16T00:00:00+00:00",
+        "collected_at": "2026-12-16T18:56:25.475662+00:00"
+    },
+    {
+        "id": "370ee93fe871015eb4aa14302e0ebd109189c9d3a13cc6dee81fab28f32672ea",
+        "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+        "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-16T00:00:00+00:00",
+        "collected_at": "2026-12-16T18:56:25.475667+00:00"
     },
     {
         "id": "1eb1a0c9f2bbd2e9a92d53dc9a7e5dd879c8a045a03b5f921316b2f9d2ce840f",
@@ -229,6 +416,17 @@
         "language": "fr",
         "published": "2026-12-15T06:00:48+00:00",
         "collected_at": "2026-12-15T16:48:32.629419+00:00"
+    },
+    {
+        "id": "249947d6fe5fa9262c7d4144d249319f38aa23afb76127ba0925f0a8cb289880",
+        "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+        "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-15T00:00:00+00:00",
+        "collected_at": "2026-12-16T18:56:25.475658+00:00"
     },
     {
         "id": "b9b5ae5da7aee7c87b4badf29945c2d5339bd122ea431b90d2939480911a5713",

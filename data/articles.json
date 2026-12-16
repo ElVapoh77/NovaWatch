@@ -1,5 +1,82 @@
 [
     {
+        "id": "2b42c6c24332b6bf93936cf9395b98329426cda8fe56ab47af73b9909299fe14",
+        "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+        "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T07:19:18+00:00",
+        "collected_at": "2026-12-16T08:03:55.932039+00:00"
+    },
+    {
+        "id": "6258add70e529624382acd9a40a4b507ab7d788db9b7b9f523f471782d041445",
+        "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
+        "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
+        "summary": "<p>NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/\">NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T06:58:00+00:00",
+        "collected_at": "2026-12-16T08:03:55.886442+00:00"
+    },
+    {
+        "id": "108579d919fd25073b9f9e8ad08c25299d70d404314f37f7921c8b4cb38af02d",
+        "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
+        "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
+        "summary": "<p>Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/lyria-4-google-ia-musique/\">Lyria 4 : Google veut faire de son IA un vrai producteur de musique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T06:29:00+00:00",
+        "collected_at": "2026-12-16T08:03:55.886454+00:00"
+    },
+    {
+        "id": "637f9d35e84bdf4dfd346409ffc9d504eedff56dc5b9102a177dce52dfbdbc9b",
+        "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+        "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+        "summary": "<p>La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/\">ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T05:53:40+00:00",
+        "collected_at": "2026-12-16T08:03:55.886464+00:00"
+    },
+    {
+        "id": "0543679a1487f68fd6406de98e0c94c7b926077364a2a511a637fd5c7e354c52",
+        "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
+        "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
+        "summary": "<p>Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/alimentation-pc-watts-dimensionner/\">Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-16T05:00:00+00:00",
+        "collected_at": "2026-12-16T08:03:55.886472+00:00"
+    },
+    {
+        "id": "1eb1a0c9f2bbd2e9a92d53dc9a7e5dd879c8a045a03b5f921316b2f9d2ce840f",
+        "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+        "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T20:53:52+00:00",
+        "collected_at": "2026-12-16T08:03:55.932053+00:00"
+    },
+    {
+        "id": "d7f0924d219c0d15cb9be52d54c5b05d9873491678d4d4a1b3335c497bb961b9",
+        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+        "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T20:00:03+00:00",
+        "collected_at": "2026-12-16T08:03:55.932062+00:00"
+    },
+    {
         "id": "ea1a1277ecd142b81272a6b32c67daabf992c4bacaebb8d6059dd8c24de5b542",
         "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
         "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
@@ -9,6 +86,17 @@
         "language": "en",
         "published": "2026-12-15T16:18:25+00:00",
         "collected_at": "2026-12-15T16:48:32.719965+00:00"
+    },
+    {
+        "id": "0200a934a9174ce3cafe920f089618222d28a9c5c4869e5b7dd7c30ab12ef696",
+        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+        "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-15T16:18:25+00:00",
+        "collected_at": "2026-12-16T08:03:55.932071+00:00"
     },
     {
         "id": "14a6436aaf2efbe57532a4a22a85c160b34bfe205630e025a99732dea93c1704",

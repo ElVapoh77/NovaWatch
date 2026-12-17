@@ -1,5 +1,60 @@
 [
     {
+        "id": "e4ecb6da9d95a11243b9d2b51b1406ea84cadb5a9d01f9f306e327a5d16c8f5b",
+        "title": "Redis suffers security breach exposing customer database backups",
+        "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T19:24:00+00:00",
+        "collected_at": "2026-12-17T19:44:23.036198+00:00"
+    },
+    {
+        "id": "3ca778241461d5be6eb76a9f7efe50ff595d19a4429df17f5ab1d160f32760ac",
+        "title": "Germany sends Android device alerts to Keenadu malware victims",
+        "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T17:32:37+00:00",
+        "collected_at": "2026-12-17T19:44:23.036206+00:00"
+    },
+    {
+        "id": "53ccede5130ce8b5de8ec8dc980d3e1f3d2cc60567a7326a0acb48c8255d22ae",
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T16:38:25+00:00",
+        "collected_at": "2026-12-17T19:44:23.036211+00:00"
+    },
+    {
+        "id": "fa2520f70da195395bdbfdbc00ea8ee36bf9167b8c784af84989ee24cf340a5d",
+        "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+        "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+        "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T15:29:51+00:00",
+        "collected_at": "2026-12-17T19:44:23.036216+00:00"
+    },
+    {
+        "id": "17d8c6c8172e915cee95d99e8e3265cb4177fb711c96dffbf68f3e82b6563a0b",
+        "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+        "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+        "summary": "<p>La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/\">FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-17T15:08:21+00:00",
+        "collected_at": "2026-12-17T19:44:22.898186+00:00"
+    },
+    {
         "id": "ca265c59c926456fa022ccaf4ff141f1df73880f7ce15e711bfad816b518686f",
         "title": "NemesIIS exploitation: From reconnaissance to ransomware",
         "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",

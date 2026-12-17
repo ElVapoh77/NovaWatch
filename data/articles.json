@@ -1,5 +1,60 @@
 [
     {
+        "id": "a054b7191c8600683eac88ee282a0bb098242cbef80e3b49f11e29c6d6e18cdf",
+        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T22:32:21+00:00",
+        "collected_at": "2026-12-17T00:56:33.076207+00:00"
+    },
+    {
+        "id": "1e64354fdf3d7ace9931077291fccdf7672acfa2b9bf02cab1f047f97d160a26",
+        "title": "Hostelworld data breach exposes guest bookings, contact details",
+        "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T21:37:40+00:00",
+        "collected_at": "2026-12-17T00:56:33.076218+00:00"
+    },
+    {
+        "id": "af70d9bd71e2e700b0c4e263893d2d441aac6b7bdeb1c436fdf898850dc0813a",
+        "title": "Resy dining reservation service taken offline after security incident",
+        "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T20:46:03+00:00",
+        "collected_at": "2026-12-17T00:56:33.076225+00:00"
+    },
+    {
+        "id": "f01c21f5df2ef6042c262912ccc8b9c970ab5b172f79e153562a565f642fcab9",
+        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T20:42:34+00:00",
+        "collected_at": "2026-12-17T00:56:33.076231+00:00"
+    },
+    {
+        "id": "066f79af961a404722a6f57b3e2d18bb8980050f207939e59aeea9064f1f16b7",
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-16T19:04:36+00:00",
+        "collected_at": "2026-12-17T00:56:33.076237+00:00"
+    },
+    {
         "id": "4d78e6cfa35c4916ffe5c77fd681044c78cfd860c9508927cbdfed3ccf43e8fa",
         "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
         "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",

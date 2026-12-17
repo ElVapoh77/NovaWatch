@@ -1,5 +1,93 @@
 [
     {
+        "id": "ca265c59c926456fa022ccaf4ff141f1df73880f7ce15e711bfad816b518686f",
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+        "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T15:01:11+00:00",
+        "collected_at": "2026-12-17T15:04:25.685453+00:00"
+    },
+    {
+        "id": "c88985c255f744c878c7f7e8228f638f7e52f561b0782bf6f2e30caca396081f",
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T14:27:54+00:00",
+        "collected_at": "2026-12-17T15:04:25.685461+00:00"
+    },
+    {
+        "id": "dacd627925a21f3d6f0eceb467185778f90fd7a11af4d8c3a0c7f01b8abc9498",
+        "title": "TikTok fined $2 bilion in Europe over addictive design",
+        "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+        "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T13:24:48+00:00",
+        "collected_at": "2026-12-17T15:04:25.685465+00:00"
+    },
+    {
+        "id": "717eb19818164105ef401a6089e7537e57199c7a811067651ccefd4e676fb556",
+        "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+        "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T12:21:42+00:00",
+        "collected_at": "2026-12-17T15:04:25.685470+00:00"
+    },
+    {
+        "id": "16149837b78154fcb16a4d1335165f2e6b1367e7a9ecd181cc266938a6c23fff",
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T11:19:46+00:00",
+        "collected_at": "2026-12-17T15:04:25.685474+00:00"
+    },
+    {
+        "id": "e49371dcb3dae8baca5b52ca22287321512815d2bfc803edfd21ce4dd6b83f48",
+        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+        "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-17T10:00:00+00:00",
+        "collected_at": "2026-12-17T15:04:25.685479+00:00"
+    },
+    {
+        "id": "0b5328410cd3807e03a013f78f935e14584357304d67dff17ffda38ee5d8f9d0",
+        "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+        "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+        "summary": "<p>Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/\">SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-17T08:15:00+00:00",
+        "collected_at": "2026-12-17T15:04:25.581831+00:00"
+    },
+    {
+        "id": "15c20b1c888b378627b72c54c17c9e57a27feeb96a25af10258c34862aceedd4",
+        "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+        "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+        "summary": "<p>Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/\">Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-17T08:10:28+00:00",
+        "collected_at": "2026-12-17T15:04:25.581838+00:00"
+    },
+    {
         "id": "c5987db94e9569f360674b33014748478f64c603d2444c8552cf6c14ee26bf24",
         "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
         "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
@@ -20,6 +108,39 @@
         "language": "en",
         "published": "2026-12-17T01:34:34+00:00",
         "collected_at": "2026-12-17T07:17:08.877770+00:00"
+    },
+    {
+        "id": "b1fe8672898492a5dddca461e7d45934098aaa67eb529c38736340e8b63dd695",
+        "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+        "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-17T00:00:00+00:00",
+        "collected_at": "2026-12-17T15:04:24.140802+00:00"
+    },
+    {
+        "id": "82a313af030d688e0d1f1a000ecf8f726b0a31dbacf24be2aee3353f6022d682",
+        "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-17T00:00:00+00:00",
+        "collected_at": "2026-12-17T15:04:24.140806+00:00"
+    },
+    {
+        "id": "55e607a0cea2cddd9e3c1591a689043eda17bca412a4ef3503fa8a8e3a9fa3b4",
+        "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+        "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de...",
+        "source": "CERT-FR Alertes",
+        "category": "Alertes",
+        "language": "fr",
+        "published": "2026-12-17T00:00:00+00:00",
+        "collected_at": "2026-12-17T15:04:24.166804+00:00"
     },
     {
         "id": "a054b7191c8600683eac88ee282a0bb098242cbef80e3b49f11e29c6d6e18cdf",

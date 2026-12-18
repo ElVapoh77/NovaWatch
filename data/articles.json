@@ -1,5 +1,16 @@
 [
     {
+        "id": "7ee42d518a191b45d042b8607684d9c9f3b58b27c241ec44fd645344a95384f0",
+        "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+        "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+        "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-18T15:00:10+00:00",
+        "collected_at": "2026-12-18T18:07:34.961845+00:00"
+    },
+    {
         "id": "f9a8b23a89fb60bde6286476e72921dadd38a3ae0ffcbed23e21e9f93cda1ab1",
         "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
         "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
@@ -42,6 +53,39 @@
         "language": "en",
         "published": "2026-12-18T08:13:51+00:00",
         "collected_at": "2026-12-18T12:42:43.675473+00:00"
+    },
+    {
+        "id": "5e74920a77784e93c3391bf7e6a616505263ed1b594f75b81876e2092fb22559",
+        "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+        "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-18T00:00:00+00:00",
+        "collected_at": "2026-12-18T18:07:32.845704+00:00"
+    },
+    {
+        "id": "0f6b0cbc88128e070f65df4125f497e55a38f61625b90c1f9dfdbc5e9202a881",
+        "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+        "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-18T00:00:00+00:00",
+        "collected_at": "2026-12-18T18:07:32.845709+00:00"
+    },
+    {
+        "id": "76da2405e29d0efaf363d26933e9e30458aa50e14739decb82e7defa6ea76374",
+        "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+        "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+        "source": "CERT-FR Alertes",
+        "category": "Alertes",
+        "language": "fr",
+        "published": "2026-12-18T00:00:00+00:00",
+        "collected_at": "2026-12-18T18:07:32.881261+00:00"
     },
     {
         "id": "bcd2b6e5002fddf8710811eb9ab73247cfdc8db3ca1e043daf43ab89cbe0cb50",

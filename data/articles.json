@@ -1,5 +1,38 @@
 [
     {
+        "id": "a9d9c2845c9fdb0b41b52b355cfefcc4685cd67a75cb1f56713fece53e596a39",
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-18T21:11:31+00:00",
+        "collected_at": "2026-12-18T21:57:51.970119+00:00"
+    },
+    {
+        "id": "a0648b0097d0a2f4db701b93df8e987037b37c99e0fc980636c23685678fa8ec",
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-18T20:12:09+00:00",
+        "collected_at": "2026-12-18T21:57:51.970131+00:00"
+    },
+    {
+        "id": "534a0c47b29588de0557dd6d7feb0d1f6387229bcc99587f25f9bb33cc15669c",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-18T19:54:51+00:00",
+        "collected_at": "2026-12-18T21:57:51.970138+00:00"
+    },
+    {
         "id": "7ee42d518a191b45d042b8607684d9c9f3b58b27c241ec44fd645344a95384f0",
         "title": "Chatbots Are Your Frontline and Your Biggest Risk",
         "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",

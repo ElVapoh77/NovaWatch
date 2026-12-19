@@ -1,5 +1,16 @@
 [
     {
+        "id": "d457d4f47937b0f77f3135b8a9562535d90bf9e3dcf77e784e1a71994da578a8",
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-18T22:41:27+00:00",
+        "collected_at": "2026-12-19T01:16:56.739131+00:00"
+    },
+    {
         "id": "a9d9c2845c9fdb0b41b52b355cfefcc4685cd67a75cb1f56713fece53e596a39",
         "title": "FreshBooks takes accounting platform offline after security threat",
         "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",

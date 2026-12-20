@@ -1,5 +1,16 @@
 [
     {
+        "id": "64c9a29ff2bc00dc7a3620274c35b60273f3a6cf2b4baefd81557bf131e2e984",
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-20T15:26:44+00:00",
+        "collected_at": "2026-12-20T18:20:30.119210+00:00"
+    },
+    {
         "id": "69409391dcca332bda7678e8ddb8c865e65949d991356f2ff4409acb3beef47b",
         "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
         "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",

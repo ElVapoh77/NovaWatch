@@ -1,5 +1,93 @@
 [
     {
+        "id": "0851e59a0cae2cc2ead918b05e73b414c40fa0579636acc53de8bf5059227f29",
+        "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+        "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+        "summary": "<p>Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/\">Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T18:10:00+00:00",
+        "collected_at": "2026-12-21T18:55:33.853990+00:00"
+    },
+    {
+        "id": "0f7ead9e517309f6478f7378f7defea7ca917b564012e2c3deef7428454d5ab5",
+        "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+        "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+        "summary": "<p>La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/\">Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T17:30:53+00:00",
+        "collected_at": "2026-12-21T18:55:33.854000+00:00"
+    },
+    {
+        "id": "e2be016725bd701008a6951b5b8df19b20b4af0a4429d5a0200b53e5d2d9d0e0",
+        "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
+        "link": "https://www.it-connect.fr/netbird-synology-client-docker/",
+        "summary": "<p>Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/netbird-synology-client-docker/\">NAS Synology : comment le connecter à un réseau NetBird avec Docker ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T17:01:35+00:00",
+        "collected_at": "2026-12-21T18:55:33.854007+00:00"
+    },
+    {
+        "id": "70e7cc9552d3c1ac57bda737b0117017432566b06eb444fd31aa724c581b2e2e",
+        "title": "LastPass warns of new phishing attacks targeting master passwords",
+        "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T16:01:21+00:00",
+        "collected_at": "2026-12-21T18:55:33.961361+00:00"
+    },
+    {
+        "id": "5a3717a4d30f89e08ca3b430b4dc5922337c15879a6e627438b936174eb8dc76",
+        "title": "Coinbase data breach exposes customer KYC verification information",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+        "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T15:26:55+00:00",
+        "collected_at": "2026-12-21T18:55:33.961370+00:00"
+    },
+    {
+        "id": "656b04257dac10fd5b0d3ce96f090e3f6e38be2aaf70bf3523c31d3ca4c98175",
+        "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+        "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+        "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T15:01:11+00:00",
+        "collected_at": "2026-12-21T18:55:33.961376+00:00"
+    },
+    {
+        "id": "b2bcd6346d2677357b262364fc38f3e2350e0f98089a5c98929ef72f5519c8ec",
+        "title": "Nestlé data breach exposed information of 1 million accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T12:56:24+00:00",
+        "collected_at": "2026-12-21T18:55:33.961382+00:00"
+    },
+    {
+        "id": "bc5697cd3cf6469ea80d6e3ec90bf6b88c099b83901ebb3a54417d94ff1740f0",
+        "title": "European railway operator Eurostar discloses data breach",
+        "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T11:38:02+00:00",
+        "collected_at": "2026-12-21T18:55:33.961387+00:00"
+    },
+    {
         "id": "3caf7667a0108ef4f53401e7d7331b5f1351c9721453d0e71fb962a5303ecd7b",
         "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
         "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",

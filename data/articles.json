@@ -1,5 +1,49 @@
 [
     {
+        "id": "1056bfc6982f4bd44d8c5ae941a48180d4d9b0a374b9efb6e449c11e23844650",
+        "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
+        "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
+        "summary": "<p>Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/swaks-tester-serveur-smtp/\">Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T08:45:00+00:00",
+        "collected_at": "2026-12-22T08:51:41.216059+00:00"
+    },
+    {
+        "id": "865e45eb4701d7f08462020580307901f99a565e2f281bd5bbfbe5052f939a36",
+        "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
+        "link": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
+        "summary": "<p>Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point !</p>\n<p>Le post <a href=\"https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/\">Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T08:45:00+00:00",
+        "collected_at": "2026-12-22T08:51:41.216071+00:00"
+    },
+    {
+        "id": "a3814ba853a86342501956d479f706aefcc27f64ad1f468b34ed9483a76a59b9",
+        "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+        "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
+        "summary": "<p>Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/\">Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T07:13:00+00:00",
+        "collected_at": "2026-12-22T08:51:41.216078+00:00"
+    },
+    {
+        "id": "9bbc38b5a0e221902e5b66a6173ff79ba0e25da2e95a98ff87d38dc2b76154ed",
+        "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
+        "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
+        "summary": "<p>Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/\">GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T06:00:00+00:00",
+        "collected_at": "2026-12-22T08:51:41.216083+00:00"
+    },
+    {
         "id": "0a76664ddbfd293f4fe512de864c41bc32a7c4a4ece289d89618b33308e2de89",
         "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
         "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",

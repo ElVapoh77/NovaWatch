@@ -1,5 +1,104 @@
 [
     {
+        "id": "bf5cae539fd59ecf62b2fcb9dfc4586af9a75664998fb972cb85a1907004676a",
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T16:32:08+00:00",
+        "collected_at": "2026-12-22T16:44:04.147363+00:00"
+    },
+    {
+        "id": "25db6f06d0d7f61c8a697b7cd1ecdd2375f36e1a1fa03a40f6a134e2e4a19cb2",
+        "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+        "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+        "summary": "<p>Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/\">OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T16:15:00+00:00",
+        "collected_at": "2026-12-22T16:44:04.046566+00:00"
+    },
+    {
+        "id": "d6400de8e5cf13a0d72566b3aec0ff8eea1501907ed28abb6d557f6a4bb40edb",
+        "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+        "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
+        "summary": "<p>Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/\">Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T15:52:17+00:00",
+        "collected_at": "2026-12-22T16:44:04.046576+00:00"
+    },
+    {
+        "id": "2b58a55869d5c2f8abc967ad8f71219328c56f52e2e2da4703347e302ef5594a",
+        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T15:36:47+00:00",
+        "collected_at": "2026-12-22T16:44:04.147373+00:00"
+    },
+    {
+        "id": "59ca8d6289a8f97eea356cde98257163e458375a2a35ce1834c87a8f42728710",
+        "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+        "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+        "summary": "<p>Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/\">iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T15:30:27+00:00",
+        "collected_at": "2026-12-22T16:44:04.046582+00:00"
+    },
+    {
+        "id": "3e2165c83fe6763132b37210fd3549fa8c8bba6a3b162a73a48a0ac2e965429a",
+        "title": "Archetyp dark web marketplace admin gets nine years in prison",
+        "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+        "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T12:17:34+00:00",
+        "collected_at": "2026-12-22T16:44:04.147380+00:00"
+    },
+    {
+        "id": "a975261c6ae60f38284cf06819c68fc1043e54fc17622b5c25ca53d63eeaf94e",
+        "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+        "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T11:11:31+00:00",
+        "collected_at": "2026-12-22T16:44:04.147386+00:00"
+    },
+    {
+        "id": "274032c4af2c78e3829165b2c7ffe33de5ae1ec92755be50f79b169b68244b00",
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T10:05:05+00:00",
+        "collected_at": "2026-12-22T16:44:04.147391+00:00"
+    },
+    {
+        "id": "9cf35704c6e8993b952d66e54f1d10c3bd8ed42f22bfe3bda0093ff6980bbc98",
+        "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+        "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+        "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T09:01:11+00:00",
+        "collected_at": "2026-12-22T16:44:04.147397+00:00"
+    },
+    {
         "id": "1056bfc6982f4bd44d8c5ae941a48180d4d9b0a374b9efb6e449c11e23844650",
         "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
         "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
@@ -53,6 +152,50 @@
         "language": "fr",
         "published": "2026-12-22T00:39:00+00:00",
         "collected_at": "2026-12-22T01:23:20.563260+00:00"
+    },
+    {
+        "id": "2d70a46ba7a43d13aa03c4290193e38a56773e772c3ac0dc477e964f6e0d92c2",
+        "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+        "summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-22T00:00:00+00:00",
+        "collected_at": "2026-12-22T16:44:02.383171+00:00"
+    },
+    {
+        "id": "48b68986e05ea7bb81d71ad8ef091d51333007d59894d48b659a32bdcee07b97",
+        "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-22T00:00:00+00:00",
+        "collected_at": "2026-12-22T16:44:02.383176+00:00"
+    },
+    {
+        "id": "4d6cc6c55fb6ce8451ce477441f89370eaa3cb418c24fd8e0b20a41e54dcb3b4",
+        "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+        "summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-22T00:00:00+00:00",
+        "collected_at": "2026-12-22T16:44:02.383182+00:00"
+    },
+    {
+        "id": "03a46f4557f4ade75013854cdfc1332cc211529ffa951b95d4704459cf30b344",
+        "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+        "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-22T00:00:00+00:00",
+        "collected_at": "2026-12-22T16:44:02.383187+00:00"
     },
     {
         "id": "15ba79a33ab6b5dd3a183f1d70e7eae18d7bd9015b1c22c1f0e2d336b7581b58",

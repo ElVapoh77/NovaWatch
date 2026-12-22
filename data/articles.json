@@ -1,5 +1,104 @@
 [
     {
+        "id": "0a76664ddbfd293f4fe512de864c41bc32a7c4a4ece289d89618b33308e2de89",
+        "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+        "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+        "summary": "<p>Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/\">Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T00:39:00+00:00",
+        "collected_at": "2026-12-22T01:23:20.563260+00:00"
+    },
+    {
+        "id": "15ba79a33ab6b5dd3a183f1d70e7eae18d7bd9015b1c22c1f0e2d336b7581b58",
+        "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+        "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
+        "summary": "<p>Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/\">Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T23:32:52+00:00",
+        "collected_at": "2026-12-22T01:23:20.563270+00:00"
+    },
+    {
+        "id": "c5e761caf55380e212b801b1adc841cad599cf8e9dba0501610eb84d3d2c748a",
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T23:00:16+00:00",
+        "collected_at": "2026-12-22T01:23:20.734937+00:00"
+    },
+    {
+        "id": "7033d85c3852755cc0c578ee0d940036245985944e3fbbe3a17a02e3809d0c20",
+        "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+        "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+        "summary": "<p>GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/\">GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T22:34:02+00:00",
+        "collected_at": "2026-12-22T01:23:20.563278+00:00"
+    },
+    {
+        "id": "b45bca6749f1bcc609f02c4c845d35f200cc4c02fc66736ea2093d5369a3b4d1",
+        "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+        "link": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+        "summary": "<p>Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/\">Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T21:19:00+00:00",
+        "collected_at": "2026-12-22T01:23:20.563285+00:00"
+    },
+    {
+        "id": "6bbd18f9053e9eff3f20d0d1c0d1194b712063c05d3d013f3f4c15ca3a937d3a",
+        "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+        "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+        "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T21:02:55+00:00",
+        "collected_at": "2026-12-22T01:23:20.734949+00:00"
+    },
+    {
+        "id": "1c8496e42a7c472dd030209faa52e62562a6355e1cd87115b4e91e2cdbf1d8eb",
+        "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+        "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+        "summary": "<p>NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/\">NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T20:28:07+00:00",
+        "collected_at": "2026-12-22T01:23:20.563291+00:00"
+    },
+    {
+        "id": "c44b44d048e7d9280dfb2aeaf6d702a72aae5bcc51a9d2a6e06e74eecfca0e73",
+        "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+        "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+        "summary": "<p>Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/\">Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-21T19:07:00+00:00",
+        "collected_at": "2026-12-22T01:23:20.563298+00:00"
+    },
+    {
+        "id": "64d0ad083c16361eb640b412d974b188c93ed9ac46364bbe219c06a194bb8af5",
+        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T19:02:59+00:00",
+        "collected_at": "2026-12-22T01:23:20.734957+00:00"
+    },
+    {
         "id": "0851e59a0cae2cc2ead918b05e73b414c40fa0579636acc53de8bf5059227f29",
         "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
         "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
@@ -53,6 +152,17 @@
         "language": "en",
         "published": "2026-12-21T15:26:55+00:00",
         "collected_at": "2026-12-21T18:55:33.961370+00:00"
+    },
+    {
+        "id": "caa805b824a98fa821f8ea7a57a58c7f5d358683ab7d4d3c61612762fd75af52",
+        "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-21T15:26:55+00:00",
+        "collected_at": "2026-12-22T01:23:20.734972+00:00"
     },
     {
         "id": "656b04257dac10fd5b0d3ce96f090e3f6e38be2aaf70bf3523c31d3ca4c98175",

@@ -1,5 +1,71 @@
 [
     {
+        "id": "e46ea85268e0e1ff0d58dfe0002fb6980d0a088f61dac0c2a8ab782ecec22526",
+        "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
+        "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+        "summary": "<p>Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/\">Claude Code : comment connecter votre compte Canva via MCP ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T17:00:00+00:00",
+        "collected_at": "2026-12-23T17:15:22.229338+00:00"
+    },
+    {
+        "id": "4458228db7165350cdfb1234b7a94ae737d2920fbae4f35121049734aceecd7e",
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T15:00:10+00:00",
+        "collected_at": "2026-12-23T17:15:22.313301+00:00"
+    },
+    {
+        "id": "a47d002bb0a2e760679170add014d674f4ebf8486b55b3ea2b4756b1d68beaaa",
+        "title": "Game marketplace itch.io discloses data breach affecting early users",
+        "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T13:54:39+00:00",
+        "collected_at": "2026-12-23T17:15:22.313316+00:00"
+    },
+    {
+        "id": "0abda17ccc7f50053c94541d7a2ccc37df143216503b90e09a28725f9b4b62be",
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T10:40:05+00:00",
+        "collected_at": "2026-12-23T17:15:22.313325+00:00"
+    },
+    {
+        "id": "bfeed38fa401b71d2eb3510e62e61119c908e798c118d22e6b19c6f1c299c993",
+        "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
+        "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
+        "summary": "<p>PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/powertoys-0-103-nouveautes/\">PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T10:25:00+00:00",
+        "collected_at": "2026-12-23T17:15:22.229349+00:00"
+    },
+    {
+        "id": "3380de9b3fc1eca463c90f7747c82bd586fa1a16a9b65c5a268e7e42e14cb212",
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T09:34:17+00:00",
+        "collected_at": "2026-12-23T17:15:22.313332+00:00"
+    },
+    {
         "id": "2c3fda2b333928bb5088bd1d544c09d56ff9b4429a0d348ab52be58a98cca301",
         "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
         "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
@@ -64,6 +130,28 @@
         "language": "fr",
         "published": "2026-12-23T04:25:00+00:00",
         "collected_at": "2026-12-23T09:57:04.386655+00:00"
+    },
+    {
+        "id": "fdc217078db3eae5486137c8f05e52e2303fb8015c2b1f3e99e646cdcd500992",
+        "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+        "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-23T00:00:00+00:00",
+        "collected_at": "2026-12-23T17:15:20.547008+00:00"
+    },
+    {
+        "id": "db89c7affbe4a187f2c97f79c64a53bd2b30c69212801b2c353c921441f7864e",
+        "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+        "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-23T00:00:00+00:00",
+        "collected_at": "2026-12-23T17:15:20.547019+00:00"
     },
     {
         "id": "a84143cbfe1a2b673a71073ed31a395445faf4b52b5ba3776a0923ea93acbb7a",

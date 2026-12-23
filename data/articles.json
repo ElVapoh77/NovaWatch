@@ -1,5 +1,71 @@
 [
     {
+        "id": "c38b5c47c0a11af0a0a9f5f6945a6c6214ba4dcfeded8a6451c49411c8b63b98",
+        "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+        "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+        "summary": "<p>Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/\">Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T21:17:24+00:00",
+        "collected_at": "2026-12-23T22:54:56.371134+00:00"
+    },
+    {
+        "id": "8d6fb431b6771e507464fe2bd271ff83cb6d3efa73c7f33d70ef0627ee82b188",
+        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T20:56:29+00:00",
+        "collected_at": "2026-12-23T22:54:56.460859+00:00"
+    },
+    {
+        "id": "fbf40d3e5166d55d4ef463c80eea5718ff761f74a0d62cc3608bac840315d0da",
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T20:19:22+00:00",
+        "collected_at": "2026-12-23T22:54:56.460869+00:00"
+    },
+    {
+        "id": "fd56b5cbea44658e9b09152d391b290214af82c41ea29dd80956b2e67fdebe93",
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T18:33:14+00:00",
+        "collected_at": "2026-12-23T22:54:56.460876+00:00"
+    },
+    {
+        "id": "031a57b3f253c5205c1a5cb7d15c000aac9a80b01a356388735d9bfcd00c5938",
+        "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+        "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+        "summary": "<p>548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/\">Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T18:20:00+00:00",
+        "collected_at": "2026-12-23T22:54:56.371145+00:00"
+    },
+    {
+        "id": "789d5377403fddd6ccbddff70eee5079e1edd332f9d22f42a244e7bba81d7858",
+        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+        "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T17:40:49+00:00",
+        "collected_at": "2026-12-23T22:54:56.460882+00:00"
+    },
+    {
         "id": "e46ea85268e0e1ff0d58dfe0002fb6980d0a088f61dac0c2a8ab782ecec22526",
         "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
         "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",

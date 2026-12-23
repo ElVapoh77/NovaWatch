@@ -1,5 +1,38 @@
 [
     {
+        "id": "a84143cbfe1a2b673a71073ed31a395445faf4b52b5ba3776a0923ea93acbb7a",
+        "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+        "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+        "summary": "<p>Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/\">Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T23:15:02+00:00",
+        "collected_at": "2026-12-23T02:18:10.106803+00:00"
+    },
+    {
+        "id": "f3449fcf073e300b23ab9990ee0b016277c46c4afa03c86fc26e26bc1bc1f2e2",
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-22T22:32:06+00:00",
+        "collected_at": "2026-12-23T02:18:10.208949+00:00"
+    },
+    {
+        "id": "a4fc4ecf94e415c3c809f920a2aa5318a10ccce510751ae5d4f342220418a962",
+        "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+        "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+        "summary": "<p>La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/\">CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-22T21:59:00+00:00",
+        "collected_at": "2026-12-23T02:18:10.106814+00:00"
+    },
+    {
         "id": "f3f81b378d71d086fc078d287907e6754e9d544d4100eb814daffa6448fa2a3f",
         "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
         "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",

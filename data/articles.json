@@ -1,5 +1,71 @@
 [
     {
+        "id": "2c3fda2b333928bb5088bd1d544c09d56ff9b4429a0d348ab52be58a98cca301",
+        "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
+        "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
+        "summary": "<p>Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/\">Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T08:55:00+00:00",
+        "collected_at": "2026-12-23T09:57:04.386626+00:00"
+    },
+    {
+        "id": "4dd3bd62ddb05d2790b43c4fd8a963d2a253e23b49946ad97ab67a5c290d6b35",
+        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+        "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+        "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-23T08:30:49+00:00",
+        "collected_at": "2026-12-23T09:57:04.479453+00:00"
+    },
+    {
+        "id": "312dd37943d003ec6eb38b35777a2b1c9148ff9222998c867738c74587e6224d",
+        "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
+        "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
+        "summary": "<p>immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/immich-4-0-nouveautes/\">immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T07:50:00+00:00",
+        "collected_at": "2026-12-23T09:57:04.386637+00:00"
+    },
+    {
+        "id": "cdd80f4ab0b0b625e09e899262e0b4aa0432fd8894f41d1088684805f0079c7b",
+        "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+        "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+        "summary": "<p>La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/\">Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T06:00:00+00:00",
+        "collected_at": "2026-12-23T09:57:04.386644+00:00"
+    },
+    {
+        "id": "6c1c479027eb6e996f3fd59f763d2599a3608fb5e613062e678929c0c244778e",
+        "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+        "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+        "summary": "<p>RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/\">RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T05:00:00+00:00",
+        "collected_at": "2026-12-23T09:57:04.386650+00:00"
+    },
+    {
+        "id": "d3576264cab0a3bd427af69e48ec1f7aa3c22d161cccbf3c8c780d840ee67b9a",
+        "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+        "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+        "summary": "<p>Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/\">DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-23T04:25:00+00:00",
+        "collected_at": "2026-12-23T09:57:04.386655+00:00"
+    },
+    {
         "id": "a84143cbfe1a2b673a71073ed31a395445faf4b52b5ba3776a0923ea93acbb7a",
         "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
         "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",

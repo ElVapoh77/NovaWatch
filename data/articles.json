@@ -1,5 +1,38 @@
 [
     {
+        "id": "a71864a518900ff6a13f86117dd674edd12605e6acbbd8f6cf5eebcade2e6821",
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-24T14:00:43+00:00",
+        "collected_at": "2026-12-24T17:43:05.121558+00:00"
+    },
+    {
+        "id": "af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-24T13:02:50+00:00",
+        "collected_at": "2026-12-24T17:43:05.121568+00:00"
+    },
+    {
+        "id": "149133e2d413c7a46f70c0a3a52f71ccb8dc80fe1bfa21d1c409f8c58945bd31",
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-24T10:50:25+00:00",
+        "collected_at": "2026-12-24T17:43:05.121575+00:00"
+    },
+    {
         "id": "1b7ae7f779631e123a84f23d591c7f763babcf0ba67de549739a9ac842bd9665",
         "title": "MongoDB warns of critical flaw enabling admin password resets",
         "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
@@ -20,6 +53,28 @@
         "language": "fr",
         "published": "2026-12-24T06:00:00+00:00",
         "collected_at": "2026-12-24T10:34:58.538420+00:00"
+    },
+    {
+        "id": "a6df76632ee6ac9900dc372f7479e81fa9b8f00b07c2c8984ce664318bd5c542",
+        "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+        "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-24T00:00:00+00:00",
+        "collected_at": "2026-12-24T17:43:03.169831+00:00"
+    },
+    {
+        "id": "95037c3794663a6d0268d6d140d98ff763e20f6666a35040880ef383246d3556",
+        "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+        "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+        "source": "CERT-FR Alertes",
+        "category": "Alertes",
+        "language": "fr",
+        "published": "2026-12-24T00:00:00+00:00",
+        "collected_at": "2026-12-24T17:43:03.243910+00:00"
     },
     {
         "id": "c38b5c47c0a11af0a0a9f5f6945a6c6214ba4dcfeded8a6451c49411c8b63b98",

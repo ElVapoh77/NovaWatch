@@ -1,5 +1,27 @@
 [
     {
+        "id": "1b7ae7f779631e123a84f23d591c7f763babcf0ba67de549739a9ac842bd9665",
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-24T09:49:51+00:00",
+        "collected_at": "2026-12-24T10:34:58.690110+00:00"
+    },
+    {
+        "id": "836c601c0390cc8c7f71882a4cd021bde532d382e5ed0492d1a1762be2ce6ae9",
+        "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
+        "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
+        "summary": "<p>Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/\">Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-24T06:00:00+00:00",
+        "collected_at": "2026-12-24T10:34:58.538420+00:00"
+    },
+    {
         "id": "c38b5c47c0a11af0a0a9f5f6945a6c6214ba4dcfeded8a6451c49411c8b63b98",
         "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
         "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",

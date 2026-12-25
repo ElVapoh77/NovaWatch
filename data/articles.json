@@ -1,5 +1,16 @@
 [
     {
+        "id": "e20a35b45bf7aaf4769a86a0edd719cfd97902e39de245b571d9338b8a7e094d",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-25T15:21:32+00:00",
+        "collected_at": "2026-12-25T17:44:05.085494+00:00"
+    },
+    {
         "id": "58f4d3493225aaf308f4c88101eb4cb5e32bffef0239022464019c0ede10c519",
         "title": "Singapore healthcare data breach impacts 1.1 million people",
         "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",

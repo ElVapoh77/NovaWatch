@@ -1,5 +1,38 @@
 [
     {
+        "id": "977b6fcae6bb079986a75ec10291789a89da74b7d4f1fc3284678e412edb34a9",
+        "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+        "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+        "summary": "<p>Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/\">Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-26T20:50:00+00:00",
+        "collected_at": "2026-12-26T20:52:20.057707+00:00"
+    },
+    {
+        "id": "2f9e42246be25bcfd62cd7dd7a645bb92116e4972d43ec69cb5570e06ac8f39e",
+        "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+        "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+        "summary": "<p>ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/zerotier-piratage-cles-controleur/\">ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-26T20:08:49+00:00",
+        "collected_at": "2026-12-26T20:52:20.057717+00:00"
+    },
+    {
+        "id": "d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-26T16:49:38+00:00",
+        "collected_at": "2026-12-26T20:52:20.114478+00:00"
+    },
+    {
         "id": "a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab",
         "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
         "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",

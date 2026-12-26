@@ -1,5 +1,27 @@
 [
     {
+        "id": "a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-26T15:32:34+00:00",
+        "collected_at": "2026-12-26T16:23:03.782571+00:00"
+    },
+    {
+        "id": "d2c15a6e4daa0fc9341d26278bba122929bceb2efa6f49749851b2826e0db707",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-26T14:31:40+00:00",
+        "collected_at": "2026-12-26T16:23:03.782582+00:00"
+    },
+    {
         "id": "24bcebe6384b87e6137988fbed393ba16224354cfe43ed376a64dc2cd8bbc5b3",
         "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
         "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",

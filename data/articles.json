@@ -1,5 +1,60 @@
 [
     {
+        "id": "d19c627f6ffa8cd57c93e307eb8545d8f3c5256a5c2e0c763479640016eeb523",
+        "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+        "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+        "summary": "<p>Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/blood-langage-programmation-opencode/\">Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-27T18:39:00+00:00",
+        "collected_at": "2026-12-27T19:45:14.226380+00:00"
+    },
+    {
+        "id": "b3415e5b7ca77a9efd345a97896c2fd8a92391c0260f05a0b03408dda354b71b",
+        "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+        "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+        "summary": "<p>Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/\">Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-27T17:16:50+00:00",
+        "collected_at": "2026-12-27T19:45:14.226389+00:00"
+    },
+    {
+        "id": "38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-27T16:40:59+00:00",
+        "collected_at": "2026-12-27T19:45:14.266667+00:00"
+    },
+    {
+        "id": "55c744bf43090f3fba4bf3a1e40632b33a62494a21de30c6bf027c0d68d020c2",
+        "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+        "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+        "summary": "<p>Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/\">Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-27T16:00:00+00:00",
+        "collected_at": "2026-12-27T19:45:14.226395+00:00"
+    },
+    {
+        "id": "f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-27T15:37:46+00:00",
+        "collected_at": "2026-12-27T19:45:14.266676+00:00"
+    },
+    {
         "id": "ea092afcbc499afe429353b045e0285e9534a3c9f92293e58485a800cbb7930c",
         "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
         "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",

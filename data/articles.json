@@ -1,5 +1,27 @@
 [
     {
+        "id": "ea092afcbc499afe429353b045e0285e9534a3c9f92293e58485a800cbb7930c",
+        "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+        "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+        "summary": "<p>Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/\">MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-27T13:28:00+00:00",
+        "collected_at": "2026-12-27T14:36:31.242595+00:00"
+    },
+    {
+        "id": "4d06adf4c9ac42e3cace6c20f2a5f76d546d8b234feb695ed3d6828b7c956736",
+        "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+        "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+        "summary": "<p>La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/\">Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-27T12:00:00+00:00",
+        "collected_at": "2026-12-27T14:36:31.242604+00:00"
+    },
+    {
         "id": "af0c8f88b14e56fdd9725ee4a7433e3ade0d177547f21d53e6e1cc7b16042941",
         "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
         "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",

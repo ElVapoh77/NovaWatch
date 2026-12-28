@@ -1,5 +1,27 @@
 [
     {
+        "id": "eaca5889bfe61ed07b8e6671e973aafefbdba97ccccfc5eb3f7a19e2235fbaa8",
+        "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+        "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+        "summary": "<p>Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/home-assistant-installer-application-officielle/\">Home Assistant Installer : l’outil officiel pour créer votre serveur domotique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T06:15:00+00:00",
+        "collected_at": "2026-12-28T06:26:57.440570+00:00"
+    },
+    {
+        "id": "60b848a3f77adeff4ef3556972d873f4c09fe37581d9c4f24355a57ed3a4d4f6",
+        "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+        "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+        "summary": "<p>Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-authentik-cve-2026-160086/\">authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T05:00:00+00:00",
+        "collected_at": "2026-12-28T06:26:57.440581+00:00"
+    },
+    {
         "id": "d19c627f6ffa8cd57c93e307eb8545d8f3c5256a5c2e0c763479640016eeb523",
         "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
         "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",

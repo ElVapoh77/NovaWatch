@@ -1,5 +1,115 @@
 [
     {
+        "id": "793e3923544930e3f964e0787105983c6126545fec62027bc6660e15e0ad4051",
+        "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+        "link": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
+        "summary": "<p>Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/tuto-proxmox-backup-server/\">Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T17:00:00+00:00",
+        "collected_at": "2026-12-28T17:46:24.865217+00:00"
+    },
+    {
+        "id": "253a7835f2b990457fa363459628a7b6055d47bd3cdb374d69355fde3cccd86e",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T15:45:22+00:00",
+        "collected_at": "2026-12-28T17:46:24.955137+00:00"
+    },
+    {
+        "id": "7124e1ffc2b34e9e5495becc5962dc25860b740500ac6d5de4b0fbdfc083fe7c",
+        "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+        "link": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+        "summary": "<p>Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/\">Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T15:36:00+00:00",
+        "collected_at": "2026-12-28T17:46:24.865227+00:00"
+    },
+    {
+        "id": "d4219c9c6918bb93f8cc5c72ae01b352d7f6a3868e13b035508a66e3f8ec9f4f",
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T15:23:54+00:00",
+        "collected_at": "2026-12-28T17:46:24.955147+00:00"
+    },
+    {
+        "id": "013a5c12368d4846316addeeef10a0ed835a1c694cf828bf093510f40a3bc06f",
+        "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+        "link": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
+        "summary": "<p>CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/\">CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T14:57:16+00:00",
+        "collected_at": "2026-12-28T17:46:24.865234+00:00"
+    },
+    {
+        "id": "8acc890e49f2f1721bd74858f6802af23e35aaf98fc67cddecaf252d410cdef3",
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T14:39:18+00:00",
+        "collected_at": "2026-12-28T17:46:24.955154+00:00"
+    },
+    {
+        "id": "a10e6d78103dae6e55624f4ea324a9a3d60496fd12bdf62b0ecb5e9b968337b7",
+        "title": "Microsoft Teams now lets admins block custom file extensions",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T13:28:56+00:00",
+        "collected_at": "2026-12-28T17:46:24.955160+00:00"
+    },
+    {
+        "id": "017f14f3972ee8ebbda992ddbbfcdf9e04b457ff3736b90eb9b587bec92b6c2c",
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T12:23:41+00:00",
+        "collected_at": "2026-12-28T17:46:24.955167+00:00"
+    },
+    {
+        "id": "74491d331322dd0ff4ab74bb5a7ce4a9d7d5f4e1a1ed4eea449940e303804026",
+        "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+        "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+        "summary": "<p>Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-critique-adminer-6-3-4/\">Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T10:00:00+00:00",
+        "collected_at": "2026-12-28T17:46:24.865251+00:00"
+    },
+    {
+        "id": "26a3476002a9715ae7a51f0d8ea6b36ccf93a5490cc9db96de1ae8aa7be64f23",
+        "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+        "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
+        "summary": "<p>Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/\">Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T08:00:00+00:00",
+        "collected_at": "2026-12-28T17:46:24.865260+00:00"
+    },
+    {
         "id": "eaca5889bfe61ed07b8e6671e973aafefbdba97ccccfc5eb3f7a19e2235fbaa8",
         "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
         "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
@@ -20,6 +130,39 @@
         "language": "fr",
         "published": "2026-12-28T05:00:00+00:00",
         "collected_at": "2026-12-28T06:26:57.440581+00:00"
+    },
+    {
+        "id": "ee228cff87b7952a4d8cbf9fee49a52228226febaf9ff3853455742b6c4a5767",
+        "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+        "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-28T00:00:00+00:00",
+        "collected_at": "2026-12-28T17:46:23.163375+00:00"
+    },
+    {
+        "id": "3cfffee60511dd9c304f01cff5bd44b7884412e28213f7d63e5102557ee698f2",
+        "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+        "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-28T00:00:00+00:00",
+        "collected_at": "2026-12-28T17:46:23.163380+00:00"
+    },
+    {
+        "id": "22d20d04c41f752f7cbe76344ea498765f5b6bdbc4150ec6d9494759927cb9ca",
+        "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+        "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+        "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+        "source": "CERT-FR",
+        "category": "Cybersécurité",
+        "language": "fr",
+        "published": "2026-12-28T00:00:00+00:00",
+        "collected_at": "2026-12-28T17:46:23.163385+00:00"
     },
     {
         "id": "d19c627f6ffa8cd57c93e307eb8545d8f3c5256a5c2e0c763479640016eeb523",

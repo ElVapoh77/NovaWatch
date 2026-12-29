@@ -1,5 +1,82 @@
 [
     {
+        "id": "20719502430677a89b8d22eac68bc42538a0c6c40be7049da75aa2637e6dbfcb",
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T16:32:43+00:00",
+        "collected_at": "2026-12-29T17:59:10.258176+00:00"
+    },
+    {
+        "id": "20148cbcbc0a63c634fb7e5d81a5ea0f8c6db7dc3e358e727f9ed5bd9b597687",
+        "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
+        "link": "https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/",
+        "summary": "<p>ReBIOS recrée le BIOS Legacy sur les PC UEFI, pour démarrer Windows XP ou MS-DOS. Fonctionnement, prérequis, limites : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/\">ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T15:58:00+00:00",
+        "collected_at": "2026-12-29T17:59:10.202210+00:00"
+    },
+    {
+        "id": "a19b6ffafb8669f469efb6cac5744792ed5bafa5ce2a479f369e2b5859a0f15b",
+        "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+        "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+        "summary": "<p>Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/\">Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T15:16:20+00:00",
+        "collected_at": "2026-12-29T17:59:10.202221+00:00"
+    },
+    {
+        "id": "61e898a4bad8cab8ca994124675fb75299b753b1e6140f8818e1bbd82409db75",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T15:00:16+00:00",
+        "collected_at": "2026-12-29T17:59:10.258187+00:00"
+    },
+    {
+        "id": "2f3dff4861db88dad43ef8a9d92dd186255c3597f3cb31435926e7d28ea4db9a",
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T14:43:10+00:00",
+        "collected_at": "2026-12-29T17:59:10.258194+00:00"
+    },
+    {
+        "id": "384c237ec4143596b020ac8913dd58f754919522f612684dd5a2a486f79b0d13",
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T12:28:42+00:00",
+        "collected_at": "2026-12-29T17:59:10.258200+00:00"
+    },
+    {
+        "id": "78317cad05ec47a923fee0f07a0a2b2efd480961bdea9cdf9c6e72bc50580129",
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T10:56:50+00:00",
+        "collected_at": "2026-12-29T17:59:10.258206+00:00"
+    },
+    {
         "id": "f1b4936fcbbad5c8f66f9fd1d10e3f80ba3f87c0d6a3ae9461e668be6de10b4c",
         "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
         "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",

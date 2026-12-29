@@ -1,5 +1,93 @@
 [
     {
+        "id": "acc0b7f78c1ea498c2b8eaae6e89e717b664415a217c2769f63447a130cb53aa",
+        "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+        "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+        "summary": "<p>PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/\">PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T23:32:53+00:00",
+        "collected_at": "2026-12-29T23:36:14.877916+00:00"
+    },
+    {
+        "id": "93e75a327f74f65706454e1606019af05abe056c3405c6d925cb4ef6e11d8283",
+        "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+        "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+        "summary": "<p>BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/\">BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T22:00:00+00:00",
+        "collected_at": "2026-12-29T23:36:14.877925+00:00"
+    },
+    {
+        "id": "0d3e6c69979ef9e39a4484e990a48d5bf49857d8794bbc2316267bf1d348e873",
+        "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+        "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+        "summary": "<p>La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/\">GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T20:48:00+00:00",
+        "collected_at": "2026-12-29T23:36:14.877932+00:00"
+    },
+    {
+        "id": "4366badecf792280f1365e62063acba13fb74351a6b8b5adee54a492a2844ce7",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T20:36:45+00:00",
+        "collected_at": "2026-12-29T23:36:14.945145+00:00"
+    },
+    {
+        "id": "1c7e3b5363ff416c85d4cdc92d07355a6717c4de917dcab65c17947f10f0af69",
+        "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+        "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+        "summary": "<p>Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/google-vol-code-gemini-4/\">Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T20:06:00+00:00",
+        "collected_at": "2026-12-29T23:36:14.877937+00:00"
+    },
+    {
+        "id": "e1f9e35b6a24cb6f4f791ca0d104cfce6b8d0f139ebe08e354c20601662bd3f9",
+        "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
+        "link": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
+        "summary": "<p>WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/\">Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T19:35:00+00:00",
+        "collected_at": "2026-12-29T23:36:14.877942+00:00"
+    },
+    {
+        "id": "eaf74871c5d0baa0cae30746b0b400a718c199e31d7422a58ee1235c3eaaafdd",
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T19:17:32+00:00",
+        "collected_at": "2026-12-29T23:36:14.945154+00:00"
+    },
+    {
+        "id": "26f348e18b8868867a349b53384ceb593c4288b82b4936d69a01805a512671a1",
+        "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
+        "link": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
+        "summary": "<p>iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/\">Quel iPad Air reconditionné pour vos usages professionnels ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T19:11:33+00:00",
+        "collected_at": "2026-12-29T23:36:14.877961+00:00"
+    },
+    {
         "id": "20719502430677a89b8d22eac68bc42538a0c6c40be7049da75aa2637e6dbfcb",
         "title": "Wyoming declares state of emergency after flood of cyberattacks",
         "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",

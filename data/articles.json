@@ -1,5 +1,38 @@
 [
     {
+        "id": "f1b4936fcbbad5c8f66f9fd1d10e3f80ba3f87c0d6a3ae9461e668be6de10b4c",
+        "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T09:16:32+00:00",
+        "collected_at": "2026-12-29T09:32:46.763771+00:00"
+    },
+    {
+        "id": "e19ccfcf9c60494b20ad6a73ebfc3b7396a61653cab9c15501f6c3573abc1052",
+        "title": "Citrix discloses breach, urges customers to rotate credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-29T08:14:58+00:00",
+        "collected_at": "2026-12-29T09:32:46.763779+00:00"
+    },
+    {
+        "id": "5dd43a18717c757284ccc0bcb741d209869dc0e66aadca7674f22083a1e7d4e5",
+        "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+        "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+        "summary": "<p>Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/\">Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-29T08:00:00+00:00",
+        "collected_at": "2026-12-29T09:32:46.718397+00:00"
+    },
+    {
         "id": "18e5d678965394ef06691cdb2b2fb75d23c86d576d574e512d0ad2c721c178ed",
         "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
         "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",

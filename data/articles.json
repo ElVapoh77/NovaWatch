@@ -1,5 +1,71 @@
 [
     {
+        "id": "18e5d678965394ef06691cdb2b2fb75d23c86d576d574e512d0ad2c721c178ed",
+        "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+        "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+        "summary": "<p>Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/\">Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T22:54:00+00:00",
+        "collected_at": "2026-12-29T01:52:54.117127+00:00"
+    },
+    {
+        "id": "60cc62fe113ab322c08d7a354c07bcfd63e0b6e86c9814051b50a1a00f9f5e51",
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T22:51:08+00:00",
+        "collected_at": "2026-12-29T01:52:54.166277+00:00"
+    },
+    {
+        "id": "648e2786646605e77a0e4e19e6b2583a63f976bf78102aad4e11ee60b85d4be1",
+        "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+        "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+        "summary": "<p>Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/\">Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T22:18:00+00:00",
+        "collected_at": "2026-12-29T01:52:54.117137+00:00"
+    },
+    {
+        "id": "fe0500f066b85751ee35b6d55c2c629a5dc1c6c6125b646062d4d198e56494e0",
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T21:37:41+00:00",
+        "collected_at": "2026-12-29T01:52:54.166285+00:00"
+    },
+    {
+        "id": "9247da3781bfa995ba4657e1e751842513f052720c2cb0263bd14ebca14e98ad",
+        "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+        "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+        "summary": "<p>Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/\">Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-28T21:35:52+00:00",
+        "collected_at": "2026-12-29T01:52:54.117143+00:00"
+    },
+    {
+        "id": "88d1867898fb0b68bf27081d0bdfe31feef6e2cce85348cba463066dc86f03bc",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-28T19:59:35+00:00",
+        "collected_at": "2026-12-29T01:52:54.166291+00:00"
+    },
+    {
         "id": "793e3923544930e3f964e0787105983c6126545fec62027bc6660e15e0ad4051",
         "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
         "link": "https://www.it-connect.fr/tuto-proxmox-backup-server/",

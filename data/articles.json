@@ -1,5 +1,60 @@
 [
     {
+        "id": "58c9aaacdb16caa325b2a100b39049b02e058f316d0ac86edc6c1cab95c45414",
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-31T16:14:11+00:00",
+        "collected_at": "2026-12-31T18:43:34.428332+00:00"
+    },
+    {
+        "id": "c0e19e319a23bc1e3572d353d2cf1af85ad5247903f3503473b71f4456d33b41",
+        "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+        "link": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+        "summary": "<p>Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/\">Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T16:03:00+00:00",
+        "collected_at": "2026-12-31T18:43:34.323917+00:00"
+    },
+    {
+        "id": "58bff2b7022783af726e60b9ea6173daff0ff227d6408c4141d9eaaaaf25fe8c",
+        "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-31T15:49:47+00:00",
+        "collected_at": "2026-12-31T18:43:34.428345+00:00"
+    },
+    {
+        "id": "af0c865af1c1087bf01f1eb832b1a58cab3b05d31295513e5465401639e97511",
+        "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+        "link": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+        "summary": "<p>TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/\">TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T15:24:39+00:00",
+        "collected_at": "2026-12-31T18:43:34.323931+00:00"
+    },
+    {
+        "id": "016367f8df8f297f514beabfc833aecce91d2ea7b4b02d79022ca30a4bb934e3",
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-31T14:45:30+00:00",
+        "collected_at": "2026-12-31T18:43:34.428355+00:00"
+    },
+    {
         "id": "2db65c77b422e4e51fd44f6a124843a7bc04829a7b5a5f62a268c8dcec3d3710",
         "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
         "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",

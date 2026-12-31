@@ -1,5 +1,49 @@
 [
     {
+        "id": "2db65c77b422e4e51fd44f6a124843a7bc04829a7b5a5f62a268c8dcec3d3710",
+        "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+        "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+        "summary": "<p>Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/\">UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T09:00:00+00:00",
+        "collected_at": "2026-12-31T10:51:19.468607+00:00"
+    },
+    {
+        "id": "16068588fa302a3db17c830937756a6ef48cbaa6c8084aa257086988be4ddb0f",
+        "title": "Vim flaw lets a crafted text file run commands when opened",
+        "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-31T08:15:23+00:00",
+        "collected_at": "2026-12-31T10:51:19.555130+00:00"
+    },
+    {
+        "id": "45c5e768f0b86a01619374ca2d94921ea45cb08e7c805929dc70558a8dd8bda1",
+        "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+        "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+        "summary": "<p>Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/\">Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T06:00:00+00:00",
+        "collected_at": "2026-12-31T10:51:19.468621+00:00"
+    },
+    {
+        "id": "9219e41bd17d7fcad58a0189f6a84a57a552f639d81bb0622020037a3d1c6ce7",
+        "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+        "link": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+        "summary": "<p>ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/\">ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T05:00:00+00:00",
+        "collected_at": "2026-12-31T10:51:19.468630+00:00"
+    },
+    {
         "id": "43156331ee9baa80f20d87bb2c1c9170d82f0116adcd05340204c8fe0ca0be21",
         "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
         "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",

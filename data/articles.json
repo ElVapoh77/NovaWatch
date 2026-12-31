@@ -1,5 +1,49 @@
 [
     {
+        "id": "43156331ee9baa80f20d87bb2c1c9170d82f0116adcd05340204c8fe0ca0be21",
+        "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+        "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+        "summary": "<p>La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/\">Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T02:24:41+00:00",
+        "collected_at": "2026-12-31T02:40:29.572414+00:00"
+    },
+    {
+        "id": "3fee2b81669429e6ae3d6ad8d7180f62fc2ce91e34b8a667ca5188ab7b3d78d5",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-30T22:47:28+00:00",
+        "collected_at": "2026-12-31T02:40:29.689468+00:00"
+    },
+    {
+        "id": "cdb534415e62ebc246a678050c841825f995fee1427ba48927da5d48c5c114e9",
+        "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+        "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+        "summary": "<p>Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/\">VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-30T22:39:00+00:00",
+        "collected_at": "2026-12-31T02:40:29.572426+00:00"
+    },
+    {
+        "id": "4969f5bc9f18732d552625eb913dac20b35ba650fd3caf45e8e3793b1477ef3e",
+        "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
+        "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+        "summary": "<p>Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/\">Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-30T21:39:00+00:00",
+        "collected_at": "2026-12-31T02:40:29.572434+00:00"
+    },
+    {
         "id": "8b8e0416e9a42525394d4dbc5f145dd87c74d9a6c8b458b4d169a59a70744fa0",
         "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
         "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",

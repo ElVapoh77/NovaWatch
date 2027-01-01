@@ -1,5 +1,38 @@
 [
     {
+        "id": "8d930807d41c9eb8c448499a4ab547941e85faed7cffc1ab1abfc3fd293cf806",
+        "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+        "link": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+        "summary": "<p>Le kit d0wnp0ur vise les iPhone sous iOS 27.0 à 27.2.1 pour voler les cookies de Safari. Versions à installer, sessions à fermer : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/\">d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2027-01-01T15:32:00+00:00",
+        "collected_at": "2027-01-01T17:23:01.354875+00:00"
+    },
+    {
+        "id": "9136f3fb1fabe4feda85bb8362ebd82b559ef12bc043f53cb08b14a2e19d1916",
+        "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+        "link": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
+        "summary": "<p>Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/\">Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2027-01-01T14:46:15+00:00",
+        "collected_at": "2027-01-01T17:23:01.354888+00:00"
+    },
+    {
+        "id": "96c37ed15d188963116b420eaf5ff029c90d6716b8b8e52a97795ae15198bf48",
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2027-01-01T13:31:39+00:00",
+        "collected_at": "2027-01-01T17:23:01.503235+00:00"
+    },
+    {
         "id": "ba49ebd19dfa5c97e355fa567574167d70f1bc1fb47fb32679b42addda6958df",
         "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
         "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",

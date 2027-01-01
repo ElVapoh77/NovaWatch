@@ -1,5 +1,38 @@
 [
     {
+        "id": "ba49ebd19dfa5c97e355fa567574167d70f1bc1fb47fb32679b42addda6958df",
+        "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
+        "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+        "summary": "<p>SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/grok-5-beta-ia-elon-musk/\">Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T23:00:28+00:00",
+        "collected_at": "2027-01-01T00:32:55.817026+00:00"
+    },
+    {
+        "id": "5fa0e04f46aef0cdaba48c2eeb6ce83192dfac554064a30682aa19100a0f766f",
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+        "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+        "source": "BleepingComputer",
+        "category": "Cybersécurité",
+        "language": "en",
+        "published": "2026-12-31T20:56:54+00:00",
+        "collected_at": "2027-01-01T00:32:55.921378+00:00"
+    },
+    {
+        "id": "e72895d7971feff84322f4150ba5be9cff60b19483c8eaf15c6ba868daf88af4",
+        "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+        "link": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+        "summary": "<p>GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/\">GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2026-12-31T19:35:54+00:00",
+        "collected_at": "2027-01-01T00:32:55.817039+00:00"
+    },
+    {
         "id": "58c9aaacdb16caa325b2a100b39049b02e058f316d0ac86edc6c1cab95c45414",
         "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
         "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",

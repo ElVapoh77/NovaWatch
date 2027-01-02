@@ -1,5 +1,16 @@
 [
     {
+        "id": "e3d49976d1d7b0adb0e127f8ff70ef34114f37270a06c0618cfcb99e5ea214f2",
+        "title": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+        "link": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+        "summary": "<p>Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/\">Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>",
+        "source": "IT-Connect",
+        "category": "Systèmes et réseaux",
+        "language": "fr",
+        "published": "2027-01-02T06:00:00+00:00",
+        "collected_at": "2027-01-02T06:08:04.530921+00:00"
+    },
+    {
         "id": "5bc2941ebda04d6c222dd6c5b28b199e9d73d7b15414e8cb68c9cd859ad689bf",
         "title": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
         "link": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
